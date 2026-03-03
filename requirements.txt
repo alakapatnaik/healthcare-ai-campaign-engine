@@ -1,0 +1,16 @@
+# --- Core AI & Eval ---
+google-genai          # For Gemini 2.0 Flash (The "Brain")
+groq
+deepeval              # The Testing Framework
+
+# --- Local Intelligence ---
+transformers          # For local NLP (Sentiment, Medical NER)
+torch                 # The engine for local models
+
+# --- Utilities ---
+pandas                # Data manipulation
+faker                 # Mock data generation
+textstat              # Readability scores (Grade level check)
+python-dotenv         # API key management
+pytest
+httpx
